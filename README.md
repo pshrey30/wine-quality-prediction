@@ -16,7 +16,7 @@ This project demonstrates a parallel ML application using Apache Spark on AWS. I
 
 ## DockerHub Repository
 
-- DockerHub Repository Link: `https://hub.docker.com/r/shreyp30/wine-quality-predictor:latest`
+- DockerHub Repository Link: `https://hub.docker.com/r/shreyp30/wine-quality-predictor`
 
 ---
 

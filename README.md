@@ -10,10 +10,6 @@ This project demonstrates a parallel ML application using Apache Spark on AWS. I
 
 ---
 
-## GitHub Repository
-
-- GitHub Repository Link: `https://github.com/pshrey30/cs643-853-pa2-sp3453`
-
 ## DockerHub Repository
 
 - DockerHub Repository Link: `https://hub.docker.com/r/shreyp30/wine-quality-predictor`
